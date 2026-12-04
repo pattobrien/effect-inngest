@@ -1,7 +1,6 @@
 import { HttpClient, HttpClientResponse } from "effect/http";
 import * as Effect from "effect/Effect";
 import * as Layer from "effect/Layer";
-import * as Option from "effect/Option";
 import * as Schedule from "effect/Schedule";
 import { describe, expect, it } from "@effect/vitest";
 import { InngestClient } from "../../src/index.js";
@@ -284,8 +283,3 @@ describe("InngestClient.checkpointAsync (spec §10.3.1)", () => {
     }),
   );
 });
-
-// Re-export so the file is treated as a module by tsgo
-export {};
-const _unused = Option.none();
-void _unused;
