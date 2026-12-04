@@ -44,3 +44,4 @@ specs/
 .opencode/
 opensrc
 examples/fixtures/_raw/
+.vitest/
